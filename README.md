@@ -267,6 +267,10 @@ It does not independently verify that the agent has enrolled or authenticated.
 sudo journalctl -u joph-agent -n 50 --no-pager
 ```
 
+```bash
+sudo journalctl -u joph-agent -n 50 -f
+```
+
 Look for messages indicating:
 
 - Successful device enrollment.
