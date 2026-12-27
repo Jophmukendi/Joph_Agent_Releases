@@ -138,7 +138,12 @@ Joph Agent performs the following operations:
 
 ## 3. Installation
 
-### 3.1 Download the Installer
+### 3.1 Check the monitor link
+```bash
+curl -fsS https://monitor.jophnex.com/agent/health/
+```
+
+### 3.2 Download the Installer
 
 Download the installation script from the public GitHub release.
 
@@ -147,18 +152,26 @@ curl -fL -o install.sh \
   https://github.com/Jophmukendi/Joph_Agent_Releases/releases/download/v1.0.0/install.sh
 ```
 
-### 3.2 Run the Installer
+### 3.3 Run the Installer
 
 Execute the installation script with root privileges.
 
+Standard installation:
 ```bash
 sudo bash install.sh \
   --server-url https://monitor.jophnex.com
 ```
 
+Installation with Docker monitoring:
+```bash
+sudo bash install.sh \
+  --server-url https://monitor.jophnex.com
+  --enable-docker
+```
+
 Replace the server URL with the address of your JophMonitor instance when applicable.
 
-### 3.3 Installation Process
+### 3.4 Installation Process
 
 The installer performs the following operations:
 
