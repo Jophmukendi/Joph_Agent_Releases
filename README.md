@@ -165,7 +165,7 @@ sudo bash install.sh \
 Installation with Docker monitoring:
 ```bash
 sudo bash install.sh \
-  --server-url https://monitor.jophnex.com
+  --server-url https://monitor.jophnex.com \
   --enable-docker
 ```
 
